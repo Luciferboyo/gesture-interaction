@@ -1,0 +1,7 @@
+{
+  "name": "Yiven AR Experience",
+  "description": "An interactive AR camera experience featuring particle effects and motion-reactive visuals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
